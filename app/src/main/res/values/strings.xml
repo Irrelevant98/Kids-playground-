@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Playground</string>
+    <string name="app_full_name">Big Kid Playground</string>
+    <string name="nav_watch">Watch</string>
+    <string name="nav_music">Music</string>
+    <string name="nav_play">Play</string>
+    <string name="nav_create">Create</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_my_space">My Space</string>
+    <string name="nav_friends">Friends</string>
+    <string name="nav_adults">Adult Controls</string>
+    <string name="privacy_badge">Ad-Free &amp; Local</string>
+    <string name="pin_default_hint">Demo PIN: 1234</string>
+</resources>
